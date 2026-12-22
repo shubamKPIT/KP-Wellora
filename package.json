@@ -1,0 +1,38 @@
+{
+  "name": "kp-wellora",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --experimental-default-type=module --test src/lib/__tests__/*.test.mjs",
+    "test:integration": "node --experimental-default-type=module --import ./tests/integration/register.mjs --test tests/integration/flow.test.mjs tests/integration/flow2.test.mjs tests/integration/flow3.test.mjs tests/integration/flow4.test.mjs tests/integration/flow5.test.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1191.0",
+    "@aws-sdk/s3-request-presigner": "^3.1191.0",
+    "@xmldom/xmldom": "^0.9.12",
+    "@zip.js/zip.js": "^2.25.1",
+    "bcryptjs": "^3.0.3",
+    "clsx": "^2.1.1",
+    "framer-motion": "^13.1.1",
+    "lucide-react": "^0.469.0",
+    "mongodb": "^7.6.0",
+    "mongoose": "^9.9.5",
+    "next": "16.3.4",
+    "next-auth": "^5.0.0-beta.32",
+    "razorpay": "^2.9.8",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "xml-crypto": "^6.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.4",
+    "tailwindcss": "^4"
+  }
+}
