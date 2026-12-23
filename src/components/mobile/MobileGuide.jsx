@@ -35,9 +35,15 @@ export default function MobileGuide() {
   };
 
   useEffect(() => {
+    let rafId;
     try {
-      if (!localStorage.getItem(GUIDE_KEY)) start();
+      if (!localStorage.getItem(GUIDE_KEY)) {
+        rafId = window.requestAnimationFrame(start);
+      }
     } catch {}
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId);
+    };
   }, []);
 
   const [box, setBox] = useState(null);

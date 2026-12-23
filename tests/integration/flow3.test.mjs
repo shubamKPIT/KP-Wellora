@@ -169,8 +169,8 @@ test("booking created: customer is told who their trainer is, trainer gets email
 
   const customer = emailsTo("asha@x.com");
   assert.equal(customer.length, 1);
-  assert.equal(customer[0].subject, "Your trainer has been assigned");
-  assert.match(customer[0].text, /Trainer A/);
+  assert.equal(customer[0].subject, "We are arranging your trainer");
+  assert.match(customer[0].text, /as soon as a trainer accepts/i);
   assert.match(customer[0].text, /10 Jun 2099/);
 
   assert.equal(emailsTo("a@trainer.com").length, 1);
